@@ -1,6 +1,6 @@
 # ARCKHÉ AI Core — un núcleo común para tus agentes de IA
 
-[![ARCKHÉ AI Core](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inema-core/guia/es/)
+[![ARCKHÉ AI Core](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-arckhe-core/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Quien tiene varios bots y automatizaciones de IA termina reinventando en cada un
 
 ## 📖 Guía
 
-Guía completa (landing + guía para pensar y construir): **https://linnoff88-dev.github.io/arckhe-inema-core/guia/es/**
+Guía completa (landing + guía para pensar y construir): **https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-arckhe-core/guia/es/**
 
 📄 Documento original: [docs/arckhe-core-arquitetura.pdf](docs/arckhe-core-arquitetura.pdf) (en portugués) — "ARCKHÉ AI Core — Sistema Operacional de Agentes Cultivados", 11 páginas.
 
@@ -21,7 +21,7 @@ Guía completa (landing + guía para pensar y construir): **https://linnoff88-de
 Abre Claude Code o Codex en la carpeta de tus proyectos y pega:
 
 ```text
-Lee el repositorio https://github.com/linnoff88-dev/arckhe-inema-core (el README, el PLAYBOOK.md, la carpeta kit y el PDF en docs). Después mira mis proyectos y ayúdame a pensar mi versión de ARCKHÉ AI Core, en lenguaje simple: lista los trabajos que se repiten; en cada uno, separa las etapas que necesitan IA de las que hace un script; dime dónde espera el trabajo y quién revisa la entrega; y encaja cada proyecto mío en los 6 módulos (inteligencia, orquestación, conocimiento, ejecución, continuidad, evolución), diciendo qué ya tengo y qué falta. Haz la cuenta de cuántas etapas de IA evitaría. Propón UN primer flujo para estandarizar (recurrente y con resultado fácil de revisar) y el nivel de autonomía con el que empieza. No instales, no muevas ni cambies nada antes de mi sí. Con mi sí: crea la carpeta del núcleo a partir del kit, ejecuta la prueba del motor de ejemplo y escribe el workflow, las reglas generales y el primer estado para el flujo elegido.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-arckhe-core (el README, el PLAYBOOK.md, la carpeta kit y el PDF en docs). Después mira mis proyectos y ayúdame a pensar mi versión de ARCKHÉ AI Core, en lenguaje simple: lista los trabajos que se repiten; en cada uno, separa las etapas que necesitan IA de las que hace un script; dime dónde espera el trabajo y quién revisa la entrega; y encaja cada proyecto mío en los 6 módulos (inteligencia, orquestación, conocimiento, ejecución, continuidad, evolución), diciendo qué ya tengo y qué falta. Haz la cuenta de cuántas etapas de IA evitaría. Propón UN primer flujo para estandarizar (recurrente y con resultado fácil de revisar) y el nivel de autonomía con el que empieza. No instales, no muevas ni cambies nada antes de mi sí. Con mi sí: crea la carpeta del núcleo a partir del kit, ejecuta la prueba del motor de ejemplo y escribe el workflow, las reglas generales y el primer estado para el flujo elegido.
 ```
 
 ## La arquitectura en una pantalla
@@ -44,23 +44,23 @@ Lee el repositorio https://github.com/linnoff88-dev/arckhe-inema-core (el README
 
 | Proyecto (nombre en el PDF) | Destino en la arquitectura | Dónde verlo |
 |---|---|---|
-| OpenPCBot | Interfaz cognitiva | [openpcbotv3](https://linnoff88-dev.github.io/arckhe-openpcbotv3/guia/) |
-| INEMACCBOT | Núcleo operativo | [inemaccbot](https://linnoff88-dev.github.io/arckhe-ccbot/guia/) |
-| EngineBridge | Adaptador de runtimes | [enginebridge](https://linnoff88-dev.github.io/arckhe-enginebridge/guia/) |
-| PromoAvatar3 | Workflow comercial | [promoavatar3](https://linnoff88-dev.github.io/arckhe-promoavatar3/guia/) |
-| GitBombando | Workflow editorial | [gitbombando](https://linnoff88-dev.github.io/arckhe-gitbombando/guia/) |
-| EventosExtremosPub | Workflow de datos | [eventosextremospub](https://linnoff88-dev.github.io/arckhe-eventosextremospub/guia/) |
-| RefazVideo | Workflow audiovisual | [refazvideo](https://linnoff88-dev.github.io/arckhe-refazvideo/guia/) |
-| YT-Pub-X3 | Motor de publicación | [yt-pub-x3](https://linnoff88-dev.github.io/arckhe-yt-pub-x3/guia/) |
-| Execução Longa | Protocolo de ejecución | [execucao-longa](https://linnoff88-dev.github.io/arckhe-execucao-longa/guia/) |
-| Session Handoff | Protocolo de transferencia | [skillmanager3x](https://linnoff88-dev.github.io/arckhe-skillmanager3x/guia/) (skill `session-handoff`) |
-| Espera Sem Você | Protocolo de espera | [espera-sem-voce](https://linnoff88-dev.github.io/arckhe-espera-sem-voce/guia/) |
-| Vigia | Servicio de monitoreo | el vigía de [espera-sem-voce](https://linnoff88-dev.github.io/arckhe-espera-sem-voce/guia/#jeitos) |
-| Observador | Servicio de auditoría | agente Observador de [loop-r](https://linnoff88-dev.github.io/arckhe-loop-r/guia/) |
-| IA Cultivada | Metodología de conocimiento | [iacultivada](https://linnoff88-dev.github.io/arckhe-iacultivada/) · [ia-cultivada-framework](https://github.com/linnoff88-dev/ia-cultivada-framework) |
-| Sistemas de melhorias | Servicio de análisis | [zelador](https://linnoff88-dev.github.io/arckhe-zelador/) · [sil-loop-r](https://linnoff88-dev.github.io/arckhe-sil-loop-r/guia/) |
-| LOOP-R | Motor experimental | [loop-r](https://linnoff88-dev.github.io/arckhe-loop-r/guia/) |
-| RSI | Estrategia de evolución | [rsi](https://linnoff88-dev.github.io/arckhe-rsi/guia/) |
+| OpenPCBot | Interfaz cognitiva | [openpcbotv3](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-openpcbotv3/guia/) |
+| ARCKHÉCCBOT | Núcleo operativo | [inemaccbot](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-ccbot/guia/) |
+| EngineBridge | Adaptador de runtimes | [enginebridge](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-enginebridge/guia/) |
+| PromoAvatar3 | Workflow comercial | [promoavatar3](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-promoavatar3/guia/) |
+| GitBombando | Workflow editorial | [gitbombando](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-gitbombando/guia/) |
+| EventosExtremosPub | Workflow de datos | [eventosextremospub](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-eventosextremospub/guia/) |
+| RefazVideo | Workflow audiovisual | [refazvideo](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-refazvideo/guia/) |
+| YT-Pub-X3 | Motor de publicación | [yt-pub-x3](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-yt-pub-x3/guia/) |
+| Execução Longa | Protocolo de ejecución | [execucao-longa](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-execucao-longa/guia/) |
+| Session Handoff | Protocolo de transferencia | [skillmanager3x](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-skillmanager3x/guia/) (skill `session-handoff`) |
+| Espera Sem Você | Protocolo de espera | [espera-sem-voce](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-espera-sem-voce/guia/) |
+| Vigia | Servicio de monitoreo | el vigía de [espera-sem-voce](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-espera-sem-voce/guia/#jeitos) |
+| Observador | Servicio de auditoría | agente Observador de [loop-r](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-loop-r/guia/) |
+| IA Cultivada | Metodología de conocimiento | [iacultivada](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-iacultivada/) · [ia-cultivada-framework](https://github.com/linnoff88-dev/ia-cultivada-framework) |
+| Sistemas de melhorias | Servicio de análisis | [zelador](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-zelador/) · [sil-loop-r](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-sil-loop-r/guia/) |
+| LOOP-R | Motor experimental | [loop-r](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-loop-r/guia/) |
+| RSI | Estrategia de evolución | [rsi](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-rsi/guia/) |
 
 Vigia, Observador, Session Handoff y Sistemas de melhorias no tienen un repositorio con ese nombre; la correspondencia de arriba la hicimos nosotros a partir de lo que hace cada proyecto.
 
@@ -120,4 +120,4 @@ cd kit/arckhe-core && python3 testes/test_motor.py
 ARCKHÉ AI Core es una propuesta, no un sistema implementado. Los cuatro perfiles, archivos y contratos JSON son sugerencias. La compatibilidad de los motores debe probarse antes de la migración. La cuenta de 30% IA / 70% motores es una simulación, no una medición.
 
 ---
-Guía gratis en [arckhe](https://linnoff88-dev.github.io/arckhe-inema-core), directo en internet.
+Guía gratis en [arckhe](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-arckhe-core), directo en internet.

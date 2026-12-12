@@ -1,6 +1,6 @@
 # PLAYBOOK — ARCKHÉ AI Core da pasta vazia ao primeiro fluxo rodando
 
-Manual de implementação da proposta [ARCKHÉ AI Core](docs/arckhe-core-arquitetura.pdf). Entender: [guia](https://linnoff88-dev.github.io/arckhe-inema-core/guia/). Kit pronto: [`kit/arckhe-core/`](kit/arckhe-core/).
+Manual de implementação da proposta [ARCKHÉ AI Core](docs/arckhe-core-arquitetura.pdf). Entender: [guia](https://linnoff88-dev.github.io/arckhe-arckhe-core/arckhe-arckhe-core/guia/). Kit pronto: [`kit/arckhe-core/`](kit/arckhe-core/).
 
 Quem faz: 🧠 você · ⚙️ script/timer · 🤖 Claude Code/Codex.
 
@@ -54,7 +54,7 @@ arckhe-core/
 
 ### Passo 1 — Criar a pasta a partir do kit ⚙️
 ```bash
-git clone https://github.com/linnoff88-dev/arckhe-inema-core.git
+git clone https://github.com/linnoff88-dev/arckhe-arckhe-core.git
 cp -r arckhe-core/kit/arckhe-core ~/arckhe-core
 cd ~/arckhe-core && python3 testes/test_motor.py   # espera: TUDO OK (16 casos)
 ```
